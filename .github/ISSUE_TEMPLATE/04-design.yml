@@ -1,0 +1,16 @@
+name: Design · 讨论需要作出取舍的方案
+description: 讨论需要作出取舍的方案
+type: Design
+body:
+- type: textarea
+  id: field-0
+  attributes:
+    label: 需要决定什么
+  validations:
+    required: true
+- type: textarea
+  id: field-1
+  attributes:
+    label: 关键约束
+  validations:
+    required: false
