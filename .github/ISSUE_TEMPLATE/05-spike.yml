@@ -1,0 +1,16 @@
+name: Spike · 通过限时调研或实验回答问题
+description: 通过限时调研或实验回答问题
+type: Spike
+body:
+- type: textarea
+  id: field-0
+  attributes:
+    label: 要回答的问题
+  validations:
+    required: true
+- type: textarea
+  id: field-1
+  attributes:
+    label: 投入上限（时间或资源）
+  validations:
+    required: false

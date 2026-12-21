@@ -1,0 +1,16 @@
+name: Task · 交付工程、文档或维护任务
+description: 交付工程、文档或维护任务
+type: Task
+body:
+- type: textarea
+  id: field-0
+  attributes:
+    label: 交付目标
+  validations:
+    required: true
+- type: textarea
+  id: field-1
+  attributes:
+    label: 如何确认完成
+  validations:
+    required: false

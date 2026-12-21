@@ -1,0 +1,16 @@
+name: Feature · 提出新的用户需求
+description: 提出新的用户需求
+type: Feature
+body:
+- type: textarea
+  id: field-0
+  attributes:
+    label: 谁在什么场景下需要什么能力
+  validations:
+    required: true
+- type: textarea
+  id: field-1
+  attributes:
+    label: 预期行为与边界
+  validations:
+    required: false
